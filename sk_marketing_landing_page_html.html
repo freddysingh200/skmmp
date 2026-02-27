@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SK Marketing. Media. Production. — Creative Growth for Bold Brands</title>
+  <meta name="description" content="SK Marketing — Social media strategy, high-impact video editing, influencer partnerships, and performance-driven lead generation. Get a free audit." />
+  <meta property="og:title" content="SK Marketing. Media. Production. — Creative Growth for Bold Brands" />
+  <meta property="og:description" content="We craft thumb‑stopping social & video content, scale paid performance, and deliver predictable leads for service and e-commerce businesses." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root{--accent:#0f62fe;--dark:#0b1020;--muted:#6b7280;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    *{box-sizing:border-box}body{margin:0;color:#111827;font-family:var(--font);background:#fff;line-height:1.5}
+    header{display:flex;align-items:center;justify-content:space-between;padding:28px 40px;border-bottom:1px solid #eef2f7}
+    .logo{font-weight:700;letter-spacing:0.6px}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 460px;gap:40px;padding:60px 40px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:700;margin-bottom:12px}
+    h1{font-size:38px;margin:0 0 16px}
+    p.lead{color:#374151;margin:0 0 24px}
+    .cta-row{display:flex;gap:12px;align-items:center}
+    .btn{background:var(--accent);color:#fff;padding:12px 18px;border-radius:8px;border:0;font-weight:700;cursor:pointer}
+    .btn.ghost{background:transparent;color:var(--dark);border:1px solid #e6eefc}
+    .form-card{background:#f8fafc;padding:18px;border-radius:12px;border:1px solid #eef2f7}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:40px}
+    .service{background:#fff;padding:20px;border-radius:12px;border:1px solid #eef2f7}
+    .service h3{margin:0 0 10px}
+    .features{padding:0 40px 40px}
+    .why{display:flex;gap:24px;padding:40px}
+    .why .col{flex:1}
+    .case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;padding:0 40px 40px}
+    .case{background:#fff;padding:18px;border-radius:10px;border:1px solid #eef2f7}
+    footer{padding:30px 40px;border-top:1px solid #eef2f7;color:var(--muted)}
+    .meta{font-size:13px;color:var(--muted)}
+    @media (max-width:980px){.hero{grid-template-columns:1fr;}.service-grid{grid-template-columns:1fr 1fr}.case-grid{grid-template-columns:1fr}nav{display:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">SK Marketing.<br><small style="font-weight:600;color:var(--muted)">Media. Production.</small></div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#work">Portfolio</a>
+      <a href="#why">Why us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div>
+        <div class="eyebrow">Creative. Strategic. Measurable.</div>
+        <h1>We make brands scroll‑stop, click‑through, and convert — from organic to paid.</h1>
+        <p class="lead">SK Marketing blends cinematic video editing, influencer partnerships and performance media to turn attention into customers. We craft campaigns that look premium and perform predictably.</p>
+        <div class="cta-row">
+          <button class="btn" onclick="location.href='#contact'">Book a Free 30‑min Audit</button>
+          <button class="btn ghost" onclick="location.href='#work'">See Our Results</button>
+        </div>
+
+        <ul style="margin-top:20px;color:var(--muted);font-weight:600">
+          <li>Fast video edits — from raw clip to polished ad-ready creatives</li>
+          <li>Influencer partnerships that move product and build trust</li>
+          <li>Performance funnels and lead-gen that scale profitably</li>
+        </ul>
+      </div>
+
+      <aside>
+        <div class="form-card">
+          <strong>Free 30‑min Audit</strong>
+          <p class="meta">Get a tailored plan: creative hooks, channel plan, and a 30‑day test blueprint.</p>
+          <form id="leadForm" action="#" onsubmit="submitForm(event)">
+            <div style="margin-top:12px">
+              <input name="name" placeholder="Your name" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefc;margin-bottom:8px" />
+              <input name="email" type="email" placeholder="Email" required style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefc;margin-bottom:8px" />
+              <input name="company" placeholder="Company / Brand" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefc;margin-bottom:8px" />
+              <select name="service" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefc;margin-bottom:8px">
+                <option value="Social Media Management">Social Media Management</option>
+                <option value="Video Editing">Video Editing</option>
+                <option value="Influencer Marketing">Influencer Marketing</option>
+                <option value="Performance Marketing">Performance Marketing</option>
+                <option value="Lead Generation">Lead Generation</option>
+              </select>
+              <input name="budget" placeholder="Monthly budget (approx.)" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefc;margin-bottom:8px" />
+            </div>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button type="submit" class="btn">Request Audit</button>
+              <a href="#contact" style="color:var(--muted);font-weight:700;text-decoration:none">Or book calendar</a>
+            </div>
+            <p class="meta" style="margin-top:8px">We treat your info confidentially. Response within 24 business hours.</p>
+          </form>
+        </div>
+      </aside>
+    </section>
+
+    <section id="services">
+      <div style="padding:20px 40px 0"><h2>What we do</h2><p class="meta">End‑to‑end creative + growth services designed to scale.</p></div>
+      <div class="service-grid">
+        <div class="service">
+          <h3>Social Media Management</h3>
+          <p>Create content calendars, short-form videos, captions, community management, and growth sprints tailored to your audience.</p>
+          <ul class="meta">
+            <li>Audience-first content strategy</li>
+            <li>Weekly content production & posting</li>
+            <li>Community & reputation management</li>
+          </ul>
+        </div>
+        <div class="service">
+          <h3>Video Editing</h3>
+          <p>Cinematic edits optimized for Reels, Shorts, TikTok and Ads — fast turnaround and multiple aspect ratios.</p>
+          <ul class="meta">
+            <li>Hook-first short edits</li>
+            <li>Long-form cuts & chaptering</li>
+            <li>Ad creative variants + A/B test packs</li>
+          </ul>
+        </div>
+        <div class="service">
+          <h3>Influencer Marketing</h3>
+          <p>From micro to macro — campaigns built for conversions and authentic storytelling.</p>
+          <ul class="meta">
+            <li>Creator sourcing & negotiation</li>
+            <li>KPI-driven briefs + tracking</li>
+            <li>Content rights & repurposing</li>
+          </ul>
+        </div>
+        <div class="service">
+          <h3>Performance Marketing</h3>
+          <p>Paid social + search funnels that find customers at scale — creative + media in one pod.</p>
+          <ul class="meta">
+            <li>CPL & ROAS optimization</li>
+            <li>Landing page + funnel testing</li>
+            <li>Attribution & creative analytics</li>
+          </ul>
+        </div>
+        <div class="service">
+          <h3>Lead Generation</h3>
+          <p>Intent-driven lead capture campaigns with qualification workflows and follow-ups.</p>
+          <ul class="meta">
+            <li>Lead magnets & quizzes</li>
+            <li>Paid lead funnels</li>
+            <li>CRM integration & nurturing</li>
+          </ul>
+        </div>
+        <div class="service">
+          <h3>Creative & Strategy</h3>
+          <p>Research-driven creative direction, brand positioning and 30/90 day growth plans.</p>
+          <ul class="meta"><li>Brand audits</li><li>Content experiments</li><li>Creative playbooks</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="why">
+      <div class="col">
+        <h2>Why choose SK Marketing</h2>
+        <p class="meta">We combine production-level creative with growth-hacked media buying — so your assets not only look great, they perform.</p>
+        <ul>
+          <li><strong>Creative-first performance:</strong> We test hooks before budgets — creative that earns clicks.</li>
+          <li><strong>Turnkey execution:</strong> Strategy, production, media, measurement — one team, one goal.</li>
+          <li><strong>Clear ROI:</strong> Transparent reporting and simple metrics that tie to business outcomes.</li>
+          <li><strong>Fast turnarounds:</strong> Edits and variants delivered in 24–72 hours for ad tests.</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>Trusted by</h3>
+        <p class="meta">(Logos / client list placeholder) — replace these with your clients to build trust.</p>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-top:12px">
+          <div class="meta">"SK turned our brand films into high-converting ads" — <em>Client A</em></div>
+          <div class="meta">"Lead quality improved by 3x in 60 days" — <em>Client B</em></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" style="padding-bottom:40px">
+      <div style="padding:20px 40px 0"><h2>Selected Video & Meta Results</h2><p class="meta">Real creative tests, real KPIs. Replace these case studies with your own data for maximum credibility.</p></div>
+      <div class="case-grid">
+        <article class="case">
+          <h4>Case: D2C Skincare — Short‑form Ads</h4>
+          <p class="meta">Challenge: Low awareness & high CPL. Solution: 8 hook‑first creatives + micro‑influencer seeding.</p>
+          <ul>
+            <li><strong>Results:</strong> 48% higher CTR; 36% lower CPL in 30 days.</li>
+            <li><strong>Creative approach:</strong> UGC-style testimonials, 3 sec hook variations, 4:5 and 9:16 aspect ratios.</li>
+          </ul>
+        </article>
+
+        <article class="case">
+          <h4>Case: B2B SaaS — Lead Gen Funnel</h4>
+          <p class="meta">Challenge: Poor demo sign-ups. Solution: Lead magnet + paid social funnel.</p>
+          <ul>
+            <li><strong>Results:</strong> CPL improved by 42%; demo-to-trial conversion up 27%.</li>
+            <li><strong>Creative approach:</strong> Problem-solution hooks, testimonial snippets, clear CTA.</li>
+          </ul>
+        </article>
+
+        <article class="case">
+          <h4>Case: Lifestyle Brand — Influencer Launch</h4>
+          <p class="meta">Challenge: Product launch required authentic reach. Solution: 12 micro-influencers + paid amplifications.</p>
+          <ul>
+            <li><strong>Results:</strong> 15k direct attributions, 2.8x ROAS on amplified content in first 2 weeks.</li>
+            <li><strong>Creative approach:</strong> Creator-led storytelling, rights secured for paid repurposing.</li>
+          </ul>
+        </article>
+
+        <article class="case">
+          <h4>Case: Local Services — Meta Ads</h4>
+          <p class="meta">Challenge: Competitive CPC. Solution: Localized creatives + lead qualification flows.</p>
+          <ul>
+            <li><strong>Results:</strong> CPL reduced by 33%; qualified leads up 2x.</li>
+            <li><strong>Creative approach:</strong> Local testimonials and short demo videos.</li>
+          </ul>
+        </article>
+      </div>
+
+      <div style="padding:0 40px">
+        <p class="meta">Want your own tailored case study? Book the free audit and we’ll send a 30‑day plan + predicted KPIs for your brand.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="padding:20px 40px 80px">
+      <h2>Let's talk growth</h2>
+      <p class="meta">Drop details and we'll reply with a tailored plan and next steps.</p>
+
+      <form id="contactForm" action="#" onsubmit="submitForm(event)">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:900px">
+          <input name="name" placeholder="Name" required style="padding:12px;border-radius:8px;border:1px solid #eef2f7" />
+          <input name="email" placeholder="Email" required style="padding:12px;border-radius:8px;border:1px solid #eef2f7" />
+          <input name="company" placeholder="Company" style="padding:12px;border-radius:8px;border:1px solid #eef2f7" />
+          <input name="phone" placeholder="Phone (optional)" style="padding:12px;border-radius:8px;border:1px solid #eef2f7" />
+          <textarea name="brief" placeholder="Short project brief — goals, timeline, budget" style="grid-column:1/-1;padding:12px;border-radius:8px;border:1px solid #eef2f7;min-height:120px"></textarea>
+        </div>
+        <div style="margin-top:12px">
+          <button class="btn" type="submit">Send project brief</button>
+          <span class="meta" style="margin-left:12px">Or schedule a call: <a href="#" style="color:var(--accent);font-weight:700">Calendly</a></span>
+        </div>
+      </form>
+
+      <p class="meta" style="margin-top:18px">Privacy: We won't share your data. By submitting you agree we may contact you about your request.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+      <div>
+        <div style="font-weight:700">SK Marketing.<small style="display:block;color:var(--muted);font-weight:600">Media. Production.</small></div>
+        <div class="meta">hello@skmarketing.example | +91 98765 43210 | Mumbai, India</div>
+      </div>
+      <div class="meta">© <span id="year"></span> SK Marketing. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function submitForm(e){
+      e.preventDefault();
+      // Replace with your real form POST endpoint or Zapier/Make integration
+      alert('Thanks — your request was received. We will reply within 24 business hours.');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
